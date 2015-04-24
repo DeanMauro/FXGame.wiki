@@ -1,1 +1,1 @@
-![](https://pitt.box.com/s/0k8otcj9o8v7slvxmm8sytf20ke4ff2m)
+![](https://drive.google.com/file/d/0B5OuMjAHWwSYY1NiaW81MGNZMGM/view?usp=sharing)
